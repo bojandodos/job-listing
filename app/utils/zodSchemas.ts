@@ -10,3 +10,9 @@ export const companySchema = z.object({
   website: z.url({ message: "Please enter a valid URL" }),
   xAccount: z.string().optional(),
 });
+
+export const jobSeekerSchema = z.object({
+  name: z.string().min(2, "Name must be at least 2 char"),
+  about: z.string().min(10, "Please provide information about you"),
+  resume: z.string().min(1, "Please upload your resume"),
+});
